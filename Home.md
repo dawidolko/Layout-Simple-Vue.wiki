@@ -213,12 +213,6 @@ npm run dev
 - **NPM** - Package management
 - **Git** - Version control
 
-## 🖼️ Preview
-
-### Desktop View
-
-[<img src="tasks/simple.webp" width="80%" alt="Desktop Preview"/>](tasks/simple.webp)
-
 ## 📖 Component Overview
 
 ### **Navbar.vue**
