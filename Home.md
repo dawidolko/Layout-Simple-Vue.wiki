@@ -1,70 +1,39 @@
-# Layout Simple Vue
+# Layout Simple
 
-[![Build](https://img.shields.io/github/actions/workflow/status/dawidolko/Layout-Simple-Vue/Build.yml?label=build&logo=github)](https://github.com/dawidolko/Layout-Simple-Vue/actions)
-[![License](https://img.shields.io/github/license/dawidolko/Layout-Simple-Vue)](https://github.com/dawidolko/Layout-Simple-Vue/blob/main/LICENSE)
-[![Stars](https://img.shields.io/github/stars/dawidolko/Layout-Simple-Vue?style=social)](https://github.com/dawidolko/Layout-Simple-Vue/stargazers)
+Layout Simple is a one-page business website layout built with Vue 3 and Vue CLI. The page is split into nine section components (navbar, sidebar, slider, industries, products, services, news, footer and a client logo wall). Each section keeps its script in a separate module under `src/data` and its stylesheet under `src/styles`, so text and lists can be edited without opening the template.
 
-## Overview
+The site content is in Polish. It is a static frontend with no backend: the newsletter form in the slider only shows a notice that this is a demo and nothing was saved.
 
-A clean and minimalist layout template built with Vue.js, providing a foundation for rapid application development. This project demonstrates modern Vue.js component architecture, routing, and responsive design patterns that can be easily customized for various web applications.
+**Live demo:** https://simplelayout.dawidolko.pl
 
-### Key Features
+## Features
 
-- 🎨 **Clean Layout** - Minimalist and professional design
-- 🧩 **Reusable Components** - Modular Vue.js architecture
-- 🗺️ **Vue Router** - Client-side navigation
-- 📱 **Responsive Design** - Mobile-first approach
-- ⚡ **Fast Performance** - Optimized Vue.js implementation
-- 🎯 **Easy Customization** - Well-structured codebase
-- 🔧 **Developer Friendly** - Clear component structure
-- 🌐 **Modern UI** - Contemporary design patterns
+- Nine section components, each wired to its own data module and stylesheet via `<script src>` and `<style src>`
+- Image slider, news strip and logo wall built on a shared `AppCarousel` component (Embla Carousel)
+- Collapsible sidebar navigation on small screens
+- A build step that prerenders the page to static HTML and writes `sitemap.xml`
+- Skip link and an accessibility panel (`frontend/public/a11y/`)
+- Lighthouse screenshots for desktop and mobile in [`docs/lighthouse`](https://github.com/dawidolko/Layout-Simple-Vue/tree/main/docs/lighthouse)
 
-## Technology Stack
+## Tech stack
 
-- **Vue.js** - Progressive JavaScript framework
-- **Vue Router** - Official routing library
-- **CSS3** - Styling and animations
-- **JavaScript** - Core programming language
-- **Webpack** - Module bundler
+From [`frontend/package.json`](https://github.com/dawidolko/Layout-Simple-Vue/blob/main/frontend/package.json):
 
-## Project Structure
+| Area | Packages |
+| --- | --- |
+| Framework | Vue 3 (`^3.2.13`) |
+| Build | Vue CLI 5 (`@vue/cli-service`, Babel plugin), core-js 3 |
+| Carousel | `embla-carousel` 8.6.0 |
+| Prerender | `playwright-core` (drives an installed Chrome) |
+| Lint | ESLint 7, `eslint-plugin-vue`, `@babel/eslint-parser` |
+| Styling | Plain CSS, one file per section |
 
-```
-Layout-Simple-Vue/
-├── src/
-│   ├── components/
-│   ├── views/
-│   ├── router/
-│   ├── assets/
-│   └── App.vue
-├── public/
-└── README.md
-```
+## Pages
 
-## Quick Start
+- [[Getting Started|Getting-Started]]
+- [[Architecture]]
+- [[Deployment]]
+- [[FAQ]]
+- [[Support]]
 
-```bash
-# Clone repository
-git clone https://github.com/dawidolko/Layout-Simple-Vue.git
-
-# Navigate to project
-cd Layout-Simple-Vue
-
-# Install dependencies
-npm install
-
-# Run development server
-npm run serve
-
-# Build for production
-npm run build
-```
-
-## Author
-
-**Dawid Olko**
-- GitHub: https://github.com/dawidolko
-
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
+Project documentation (PDF and DOCX) is in [`docs/`](https://github.com/dawidolko/Layout-Simple-Vue/tree/main/docs). License: MIT. The Heebo font keeps its own SIL OFL licence, see [`CREDITS.md`](https://github.com/dawidolko/Layout-Simple-Vue/blob/main/CREDITS.md).
