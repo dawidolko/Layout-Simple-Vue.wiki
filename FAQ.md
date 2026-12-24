@@ -20,9 +20,9 @@ The prerender step checks that the page renders exactly one `<h1>` and exits wit
 
 No. `subscribe()` in `SliderScript.js` clears the field and shows a notice (in Polish) that this is a demo and the address was not saved.
 
-### The README says the slider is not built on a carousel library. Is that right?
+### What is the slider built on?
 
-Not any more. `AppCarousel.vue` imports `embla-carousel` (pinned to 8.6.0 in `package.json`), and the slider, news, footer and logo-wall sections use it.
+`AppCarousel.vue` imports `embla-carousel` (pinned to 8.6.0 in `package.json`), and the slider, news, footer and logo-wall sections use it.
 
 ### Which Node version should I use?
 
