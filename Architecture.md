@@ -44,6 +44,8 @@ The data module exports a full component options object (`name`, `data()`, and w
 
 `AppCarousel.vue` wraps Embla Carousel and is used by the slider, news, footer and logo-wall sections.
 
+<img src="https://raw.githubusercontent.com/dawidolko/Layout-Simple-Vue/main/tasks/simple.webp" alt="The whole layout on a desktop screen, from the slider to the contact section" width="500">
+
 ## Build flow
 
 ```mermaid

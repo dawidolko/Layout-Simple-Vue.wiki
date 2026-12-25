@@ -1,5 +1,7 @@
 # Layout Simple
 
+![Layout Simple: a picture of the project above a band with its logo, its name and simplelayout.dawidolko.pl](https://raw.githubusercontent.com/wiki/dawidolko/Layout-Simple-Vue/images/banner.jpg)
+
 Layout Simple is a one-page business website layout built with Vue 3 and Vue CLI. The page is split into nine section components (navbar, sidebar, slider, industries, products, services, news, footer and a client logo wall). Each section keeps its script in a separate module under `src/data` and its stylesheet under `src/styles`, so text and lists can be edited without opening the template.
 
 The site content is in Polish. It is a static frontend with no backend: the newsletter form in the slider only shows a notice that this is a demo and nothing was saved.
@@ -14,6 +16,8 @@ The site content is in Polish. It is a static frontend with no backend: the news
 - A build step that prerenders the page to static HTML and writes `sitemap.xml`
 - Skip link and an accessibility panel (`frontend/public/a11y/`)
 - Lighthouse screenshots for desktop and mobile in [`docs/lighthouse`](https://github.com/dawidolko/Layout-Simple-Vue/tree/main/docs/lighthouse)
+
+![The live site on a desktop screen](https://raw.githubusercontent.com/dawidolko/Layout-Simple-Vue/main/docs/readme/desktop.webp)
 
 ## Tech stack
 
